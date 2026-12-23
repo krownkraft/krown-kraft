@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Krown Kraft — Premium Watches</title>
+<style>body{margin:0;font-family:Arial,sans-serif;background:#0a0a0a;color:#f5f5f5}header{text-align:center;padding:40px 16px;background:linear-gradient(180deg,#1a1405,#0a0a0a)}h1{color:#d4af37;letter-spacing:3px;margin:8px 0}.tag{color:#ccc}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px;padding:24px;max-width:1100px;margin:auto}.card{background:#161616;border:1px solid #333;border-radius:14px;padding:18px;text-align:center}.card img{width:100%;border-radius:10px}.price{color:#d4af37;font-size:22px;font-weight:bold}.old{color:#888;text-decoration:line-through;font-size:14px}.btn{display:inline-block;margin-top:10px;background:#25D366;color:#fff;padding:11px 20px;border-radius:8px;text-decoration:none;font-weight:bold}footer{text-align:center;padding:28px;color:#999}</style></head>
+<body><header><h1>👑 KROWN KRAFT</h1><p class="tag">Premium Watches | Luxury • Smart • Classic<br>COD Available | Pan India Delivery</p>
+<a class="btn" href="https://wa.me/916386101580?text=Hi%20Krown%20Kraft,%20I%20want%20to%20order%20a%20watch">Order on WhatsApp</a></header>
+<div class="grid" id="grid"></div>
+<footer>© Krown Kraft • Order on WhatsApp: 6386101580<br>Instagram: @krownkraftindia • Facebook: facebook.com/krownkraftindia</footer>
+<script>
+const products=[
+["Luxury Rose Gold Watch (Women)",2049],["Premium Chronograph 42mm (Men)",2399],["Diver Style Luxury Watch (Men)",5599],
+["Classic Chronograph (Men)",2199],["Rose Gold Premium Watch (Women)",1949],["Elegant Ladies Watch",1698],
+["Square Dial Premium Watch",1998],["Chronograph 44mm (Men)",2198],["Premium Chronograph (Men)",2199],
+["Open Heart Automatic Style Watch",4398]];
+document.getElementById('grid').innerHTML=products.map(p=>`<div class="card"><h3>${p[0]}</h3><div class="price">₹${p[1].toLocaleString('en-IN')}</div><div>+ Shipping • COD Available</div><a class="btn" href="https://wa.me/916386101580?text=${encodeURIComponent('Hi Krown Kraft, I want to order: '+p[0]+' (₹'+p[1]+')')}">Order Now</a></div>`).join('');
+</script></body></html>
