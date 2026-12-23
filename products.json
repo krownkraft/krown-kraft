@@ -1,0 +1,545 @@
+[
+ {
+  "slug": "sofie-rose-gold",
+  "name": "Sofie Rose Gold",
+  "category": "her",
+  "catalogue_price": 1650,
+  "price": 2149,
+  "shipping": "Free Shipping",
+  "description": "Elegant rose-gold dial with a slim premium strap — daily luxury for her.",
+  "hero": "products/sofie-rose-gold/hero.jpg",
+  "images": [
+   "products/sofie-rose-gold/img-01.jpg",
+   "products/sofie-rose-gold/img-02.jpg",
+   "products/sofie-rose-gold/img-03.jpg",
+   "products/sofie-rose-gold/img-04.jpg",
+   "products/sofie-rose-gold/img-05.jpg"
+  ],
+  "videos": [
+   "products/sofie-rose-gold/video-01.mp4"
+  ]
+ },
+ {
+  "slug": "sport-chronograph-42",
+  "name": "Sport Chronograph 42mm",
+  "category": "him",
+  "catalogue_price": 2000,
+  "price": 2499,
+  "shipping": "Free Shipping",
+  "description": "Bold 42mm chronograph with a sporty luxury design and premium metal finish.",
+  "hero": "products/sport-chronograph-42/hero.jpg",
+  "images": [
+   "products/sport-chronograph-42/img-01.jpg",
+   "products/sport-chronograph-42/img-02.jpg",
+   "products/sport-chronograph-42/img-03.jpg"
+  ],
+  "videos": [
+   "products/sport-chronograph-42/video-01.mp4"
+  ]
+ },
+ {
+  "slug": "diver-300m",
+  "name": "Diver 300M Luxury",
+  "category": "him",
+  "catalogue_price": 5200,
+  "price": 5699,
+  "shipping": "Free Shipping",
+  "description": "Deep-sea diver style with rotating bezel and a heavy premium build.",
+  "hero": "products/diver-300m/hero.jpg",
+  "images": [
+   "products/diver-300m/img-01.jpg",
+   "products/diver-300m/img-02.jpg",
+   "products/diver-300m/img-03.jpg",
+   "products/diver-300m/img-04.jpg",
+   "products/diver-300m/img-05.jpg"
+  ],
+  "videos": [
+   "products/diver-300m/video-01.mp4",
+   "products/diver-300m/video-02.mp4"
+  ]
+ },
+ {
+  "slug": "museum-chronograph",
+  "name": "Minimal Museum Chronograph",
+  "category": "him",
+  "catalogue_price": 1800,
+  "price": 2299,
+  "shipping": "Free Shipping",
+  "description": "Clean minimal dial, classic design — perfect for formal wear.",
+  "hero": "products/museum-chronograph/hero.jpg",
+  "images": [
+   "products/museum-chronograph/img-01.jpg",
+   "products/museum-chronograph/img-02.jpg",
+   "products/museum-chronograph/img-03.jpg",
+   "products/museum-chronograph/img-04.jpg",
+   "products/museum-chronograph/img-05.jpg",
+   "products/museum-chronograph/img-06.jpg",
+   "products/museum-chronograph/img-07.jpg"
+  ],
+  "videos": []
+ },
+ {
+  "slug": "rose-gold-crystal",
+  "name": "Rose Gold Crystal Watch",
+  "category": "her",
+  "catalogue_price": 1550,
+  "price": 2049,
+  "shipping": "Free Shipping",
+  "description": "Rose gold finish with a crystal-studded dial, for parties and every day.",
+  "hero": "products/rose-gold-crystal/hero.jpg",
+  "images": [
+   "products/rose-gold-crystal/img-01.jpg",
+   "products/rose-gold-crystal/img-02.jpg",
+   "products/rose-gold-crystal/img-03.jpg"
+  ],
+  "videos": [
+   "products/rose-gold-crystal/video-01.mp4"
+  ]
+ },
+ {
+  "slug": "elegance-for-her",
+  "name": "Elegance For Her",
+  "category": "her",
+  "catalogue_price": 1299,
+  "price": 1798,
+  "shipping": "Free Shipping",
+  "description": "Slim elegant design with a premium look at a budget price.",
+  "hero": "products/elegance-for-her/hero.jpg",
+  "images": [
+   "products/elegance-for-her/img-01.jpg",
+   "products/elegance-for-her/img-02.jpg",
+   "products/elegance-for-her/img-03.jpg",
+   "products/elegance-for-her/img-04.jpg",
+   "products/elegance-for-her/img-05.jpg",
+   "products/elegance-for-her/img-06.jpg",
+   "products/elegance-for-her/img-07.jpg",
+   "products/elegance-for-her/img-08.jpg",
+   "products/elegance-for-her/img-09.jpg"
+  ],
+  "videos": []
+ },
+ {
+  "slug": "square-dial-premium",
+  "name": "Square Dial Premium",
+  "category": "him",
+  "catalogue_price": 1599,
+  "price": 2098,
+  "shipping": "Free Shipping",
+  "description": "Modern square dial with a ceramic-style finish and unique premium look.",
+  "hero": "products/square-dial-premium/hero.jpg",
+  "images": [
+   "products/square-dial-premium/img-01.jpg",
+   "products/square-dial-premium/img-02.jpg",
+   "products/square-dial-premium/img-03.jpg",
+   "products/square-dial-premium/img-04.jpg",
+   "products/square-dial-premium/img-05.jpg"
+  ],
+  "videos": [
+   "products/square-dial-premium/video-01.mp4"
+  ]
+ },
+ {
+  "slug": "chronograph-44",
+  "name": "Chronograph 44mm",
+  "category": "him",
+  "catalogue_price": 1799,
+  "price": 2298,
+  "shipping": "Free Shipping",
+  "description": "Big 44mm dial, bold chronograph, strong wrist presence.",
+  "hero": "products/chronograph-44/hero.jpg",
+  "images": [
+   "products/chronograph-44/img-01.jpg",
+   "products/chronograph-44/img-02.jpg",
+   "products/chronograph-44/img-03.jpg",
+   "products/chronograph-44/img-04.jpg",
+   "products/chronograph-44/img-05.jpg",
+   "products/chronograph-44/img-06.jpg",
+   "products/chronograph-44/img-07.jpg",
+   "products/chronograph-44/img-08.jpg"
+  ],
+  "videos": [
+   "products/chronograph-44/video-01.mp4"
+  ]
+ },
+ {
+  "slug": "premium-chronograph",
+  "name": "Premium Chronograph",
+  "category": "him",
+  "catalogue_price": 1800,
+  "price": 2299,
+  "shipping": "Free Shipping",
+  "description": "Premium chronograph design with a rich dial texture and luxury feel.",
+  "hero": "products/premium-chronograph/hero.jpg",
+  "images": [
+   "products/premium-chronograph/img-01.jpg",
+   "products/premium-chronograph/img-02.jpg",
+   "products/premium-chronograph/img-03.jpg",
+   "products/premium-chronograph/img-04.jpg",
+   "products/premium-chronograph/img-05.jpg",
+   "products/premium-chronograph/img-06.jpg",
+   "products/premium-chronograph/img-07.jpg"
+  ],
+  "videos": [
+   "products/premium-chronograph/video-01.mp4"
+  ]
+ },
+ {
+  "slug": "open-heart-automatic",
+  "name": "Open Heart Automatic",
+  "category": "him",
+  "catalogue_price": 3999,
+  "price": 4498,
+  "shipping": "Free Shipping",
+  "description": "Open-heart dial with visible movement style — a true luxury experience.",
+  "hero": "products/open-heart-automatic/hero.jpg",
+  "images": [
+   "products/open-heart-automatic/img-01.jpg",
+   "products/open-heart-automatic/img-02.jpg",
+   "products/open-heart-automatic/img-03.jpg",
+   "products/open-heart-automatic/img-04.jpg",
+   "products/open-heart-automatic/img-05.jpg",
+   "products/open-heart-automatic/img-06.jpg"
+  ],
+  "videos": [
+   "products/open-heart-automatic/video-01.mp4",
+   "products/open-heart-automatic/video-02.mp4"
+  ]
+ },
+ {
+  "slug": "classic-complication",
+  "name": "Classic Complication Chronograph",
+  "category": "him",
+  "catalogue_price": 2099,
+  "price": 2598,
+  "shipping": "Free Shipping",
+  "description": "Timeless classic chronograph with detailed sub-dials and heritage styling.",
+  "hero": "products/classic-complication/hero.jpg",
+  "images": [
+   "products/classic-complication/img-01.jpg",
+   "products/classic-complication/img-02.jpg",
+   "products/classic-complication/img-03.jpg",
+   "products/classic-complication/img-04.jpg",
+   "products/classic-complication/img-05.jpg",
+   "products/classic-complication/img-06.jpg",
+   "products/classic-complication/img-07.jpg",
+   "products/classic-complication/img-08.jpg",
+   "products/classic-complication/img-09.jpg"
+  ],
+  "videos": []
+ },
+ {
+  "slug": "heritage-classic",
+  "name": "Heritage Classic",
+  "category": "him",
+  "catalogue_price": 1500,
+  "price": 1999,
+  "shipping": "Free Shipping",
+  "description": "Refined heritage design with a clean dial and polished case.",
+  "hero": "products/heritage-classic/hero.jpg",
+  "images": [
+   "products/heritage-classic/img-01.jpg",
+   "products/heritage-classic/img-02.jpg",
+   "products/heritage-classic/img-03.jpg"
+  ],
+  "videos": [
+   "products/heritage-classic/video-01.mp4"
+  ]
+ },
+ {
+  "slug": "racing-chronograph",
+  "name": "Racing Chronograph",
+  "category": "him",
+  "catalogue_price": 2500,
+  "price": 2999,
+  "shipping": "Free Shipping",
+  "description": "Motorsport-inspired racing chronograph with a bold sporty case.",
+  "hero": "products/racing-chronograph/hero.jpg",
+  "images": [
+   "products/racing-chronograph/img-01.jpg",
+   "products/racing-chronograph/img-02.jpg",
+   "products/racing-chronograph/img-03.jpg",
+   "products/racing-chronograph/img-04.jpg",
+   "products/racing-chronograph/img-05.jpg",
+   "products/racing-chronograph/img-06.jpg",
+   "products/racing-chronograph/img-07.jpg"
+  ],
+  "videos": [
+   "products/racing-chronograph/video-01.mp4"
+  ]
+ },
+ {
+  "slug": "ceramic-chronograph",
+  "name": "Ceramic Chronograph",
+  "category": "him",
+  "catalogue_price": 1899,
+  "price": 2398,
+  "shipping": "Free Shipping",
+  "description": "Sleek ceramic-style chronograph with a modern premium finish.",
+  "hero": "products/ceramic-chronograph/hero.jpg",
+  "images": [
+   "products/ceramic-chronograph/img-01.jpg",
+   "products/ceramic-chronograph/img-02.jpg",
+   "products/ceramic-chronograph/img-03.jpg",
+   "products/ceramic-chronograph/img-04.jpg",
+   "products/ceramic-chronograph/img-05.jpg",
+   "products/ceramic-chronograph/img-06.jpg",
+   "products/ceramic-chronograph/img-07.jpg"
+  ],
+  "videos": [
+   "products/ceramic-chronograph/video-01.mp4"
+  ]
+ },
+ {
+  "slug": "landmark-automatic-40",
+  "name": "Landmark Automatic 40mm",
+  "category": "him",
+  "catalogue_price": 1800,
+  "price": 2299,
+  "shipping": "Free Shipping",
+  "description": "40mm automatic-style classic with a fluted bezel and elegant dial.",
+  "hero": "products/landmark-automatic-40/hero.jpg",
+  "images": [
+   "products/landmark-automatic-40/img-01.jpg",
+   "products/landmark-automatic-40/img-02.jpg",
+   "products/landmark-automatic-40/img-03.jpg",
+   "products/landmark-automatic-40/img-04.jpg",
+   "products/landmark-automatic-40/img-05.jpg"
+  ],
+  "videos": []
+ },
+ {
+  "slug": "bold-oversized-chronograph",
+  "name": "Bold Oversized Chronograph",
+  "category": "him",
+  "catalogue_price": 1999,
+  "price": 2498,
+  "shipping": "Free Shipping",
+  "description": "Oversized bold chronograph built to stand out on the wrist.",
+  "hero": "products/bold-oversized-chronograph/hero.jpg",
+  "images": [
+   "products/bold-oversized-chronograph/img-01.jpg",
+   "products/bold-oversized-chronograph/img-02.jpg",
+   "products/bold-oversized-chronograph/img-03.jpg",
+   "products/bold-oversized-chronograph/img-04.jpg",
+   "products/bold-oversized-chronograph/img-05.jpg"
+  ],
+  "videos": [
+   "products/bold-oversized-chronograph/video-01.mp4"
+  ]
+ },
+ {
+  "slug": "elegant-dress-watch",
+  "name": "Elegant Dress Watch",
+  "category": "him",
+  "catalogue_price": 1599,
+  "price": 2098,
+  "shipping": "Free Shipping",
+  "description": "Slim elegant dress watch with a luxury finish for formal occasions.",
+  "hero": "products/elegant-dress-watch/hero.jpg",
+  "images": [
+   "products/elegant-dress-watch/img-01.jpg",
+   "products/elegant-dress-watch/img-02.jpg",
+   "products/elegant-dress-watch/img-03.jpg",
+   "products/elegant-dress-watch/img-04.jpg",
+   "products/elegant-dress-watch/img-05.jpg",
+   "products/elegant-dress-watch/img-06.jpg",
+   "products/elegant-dress-watch/img-07.jpg",
+   "products/elegant-dress-watch/img-08.jpg",
+   "products/elegant-dress-watch/img-09.jpg",
+   "products/elegant-dress-watch/img-10.jpg",
+   "products/elegant-dress-watch/img-11.jpg"
+  ],
+  "videos": []
+ },
+ {
+  "slug": "vintage-heritage-classic",
+  "name": "Vintage Heritage Classic",
+  "category": "him",
+  "catalogue_price": 1650,
+  "price": 2149,
+  "shipping": "Free Shipping",
+  "description": "Vintage-inspired heritage classic with timeless styling.",
+  "hero": "products/vintage-heritage-classic/hero.jpg",
+  "images": [
+   "products/vintage-heritage-classic/img-01.jpg",
+   "products/vintage-heritage-classic/img-02.jpg",
+   "products/vintage-heritage-classic/img-03.jpg",
+   "products/vintage-heritage-classic/img-04.jpg",
+   "products/vintage-heritage-classic/img-05.jpg",
+   "products/vintage-heritage-classic/img-06.jpg",
+   "products/vintage-heritage-classic/img-07.jpg",
+   "products/vintage-heritage-classic/img-08.jpg"
+  ],
+  "videos": [
+   "products/vintage-heritage-classic/video-01.mp4"
+  ]
+ },
+ {
+  "slug": "pro-diver",
+  "name": "Pro Diver Watch",
+  "category": "him",
+  "catalogue_price": 1899,
+  "price": 2398,
+  "shipping": "Free Shipping",
+  "description": "Professional diver style with a unidirectional bezel and bold markers.",
+  "hero": "products/pro-diver/hero.jpg",
+  "images": [
+   "products/pro-diver/img-01.jpg",
+   "products/pro-diver/img-02.jpg",
+   "products/pro-diver/img-03.jpg",
+   "products/pro-diver/img-04.jpg",
+   "products/pro-diver/img-05.jpg",
+   "products/pro-diver/img-06.jpg"
+  ],
+  "videos": []
+ },
+ {
+  "slug": "oval-elegance",
+  "name": "Oval Elegance Watch",
+  "category": "her",
+  "catalogue_price": 1699,
+  "price": 2198,
+  "shipping": "Free Shipping",
+  "description": "Graceful oval case with an elegant luxury dial for her.",
+  "hero": "products/oval-elegance/hero.jpg",
+  "images": [
+   "products/oval-elegance/img-01.jpg",
+   "products/oval-elegance/img-02.jpg",
+   "products/oval-elegance/img-03.jpg",
+   "products/oval-elegance/img-04.jpg"
+  ],
+  "videos": [
+   "products/oval-elegance/video-01.mp4"
+  ]
+ },
+ {
+  "slug": "precision-day-date-41",
+  "name": "Precision Day-Date 41mm",
+  "category": "him",
+  "catalogue_price": 1650,
+  "price": 2149,
+  "shipping": "Free Shipping",
+  "description": "41mm precision classic with day and date display.",
+  "hero": "products/precision-day-date-41/hero.jpg",
+  "images": [
+   "products/precision-day-date-41/img-01.jpg",
+   "products/precision-day-date-41/img-02.jpg",
+   "products/precision-day-date-41/img-03.jpg",
+   "products/precision-day-date-41/img-04.jpg",
+   "products/precision-day-date-41/img-05.jpg",
+   "products/precision-day-date-41/img-06.jpg",
+   "products/precision-day-date-41/img-07.jpg"
+  ],
+  "videos": [
+   "products/precision-day-date-41/video-01.mp4"
+  ]
+ },
+ {
+  "slug": "tailor-classic-35",
+  "name": "Tailor Classic 35mm",
+  "category": "her",
+  "catalogue_price": 1999,
+  "price": 2498,
+  "shipping": "Free Shipping",
+  "description": "35mm tailored classic with a clean, versatile premium look.",
+  "hero": "products/tailor-classic-35/hero.jpg",
+  "images": [
+   "products/tailor-classic-35/img-01.jpg",
+   "products/tailor-classic-35/img-02.jpg",
+   "products/tailor-classic-35/img-03.jpg",
+   "products/tailor-classic-35/img-04.jpg",
+   "products/tailor-classic-35/img-05.jpg",
+   "products/tailor-classic-35/img-06.jpg",
+   "products/tailor-classic-35/img-07.jpg",
+   "products/tailor-classic-35/img-08.jpg",
+   "products/tailor-classic-35/img-09.jpg"
+  ],
+  "videos": [
+   "products/tailor-classic-35/video-01.mp4"
+  ]
+ },
+ {
+  "slug": "fit-band-air",
+  "name": "Fit Band Air",
+  "category": "smart",
+  "catalogue_price": 1899,
+  "price": 2398,
+  "shipping": "Free Shipping",
+  "description": "Lightweight fitness band with health tracking.",
+  "hero": null,
+  "images": [],
+  "videos": [],
+  "coming_soon": true,
+  "note": "Actual catalogue images coming soon"
+ },
+ {
+  "slug": "amoled-smartwatch-pro",
+  "name": "AMOLED Smartwatch Pro",
+  "category": "smart",
+  "catalogue_price": 1750,
+  "price": 2249,
+  "shipping": "Free Shipping",
+  "description": "Bright AMOLED display smartwatch with calling features.",
+  "hero": null,
+  "images": [],
+  "videos": [],
+  "coming_soon": true,
+  "note": "Actual catalogue images coming soon"
+ },
+ {
+  "slug": "fitness-band-pro",
+  "name": "Fitness Band Pro",
+  "category": "smart",
+  "catalogue_price": 1799,
+  "price": 2298,
+  "shipping": "Free Shipping",
+  "description": "Advanced fitness and recovery tracking band.",
+  "hero": null,
+  "images": [],
+  "videos": [],
+  "coming_soon": true,
+  "note": "Actual catalogue images coming soon"
+ },
+ {
+  "slug": "smartwatch-8",
+  "name": "Smartwatch 8",
+  "category": "smart",
+  "catalogue_price": 2600,
+  "price": 3099,
+  "shipping": "Free Shipping",
+  "description": "Premium smartwatch with health and fitness tracking.",
+  "hero": null,
+  "images": [],
+  "videos": [],
+  "coming_soon": true,
+  "note": "Actual catalogue images coming soon"
+ },
+ {
+  "slug": "smartwatch-8-silver",
+  "name": "Smartwatch 8 Silver",
+  "category": "smart",
+  "catalogue_price": 2600,
+  "price": 3099,
+  "shipping": "Free Shipping",
+  "description": "Premium smartwatch in a silver finish.",
+  "hero": null,
+  "images": [],
+  "videos": [],
+  "coming_soon": true,
+  "note": "Actual catalogue images coming soon"
+ },
+ {
+  "slug": "ultra-smartwatch",
+  "name": "Ultra Smartwatch",
+  "category": "smart",
+  "catalogue_price": 2399,
+  "price": 2898,
+  "shipping": "Free Shipping",
+  "description": "Rugged ultra smartwatch with a big bright display.",
+  "hero": null,
+  "images": [],
+  "videos": [],
+  "coming_soon": true,
+  "note": "Actual catalogue images coming soon"
+ }
+]

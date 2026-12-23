@@ -1,15 +1,137 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Krown Kraft — Premium Watches</title>
-<style>body{margin:0;font-family:Arial,sans-serif;background:#0a0a0a;color:#f5f5f5}header{text-align:center;padding:40px 16px;background:linear-gradient(180deg,#1a1405,#0a0a0a)}h1{color:#d4af37;letter-spacing:3px;margin:8px 0}.tag{color:#ccc}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px;padding:24px;max-width:1100px;margin:auto}.card{background:#161616;border:1px solid #333;border-radius:14px;padding:18px;text-align:center}.card img{width:100%;border-radius:10px}.price{color:#d4af37;font-size:22px;font-weight:bold}.old{color:#888;text-decoration:line-through;font-size:14px}.btn{display:inline-block;margin-top:10px;background:#25D366;color:#fff;padding:11px 20px;border-radius:8px;text-decoration:none;font-weight:bold}footer{text-align:center;padding:28px;color:#999}</style></head>
-<body><header><h1>👑 KROWN KRAFT</h1><p class="tag">Premium Watches | Luxury • Smart • Classic<br>COD Available | Pan India Delivery</p>
-<a class="btn" href="https://wa.me/916386101580?text=Hi%20Krown%20Kraft,%20I%20want%20to%20order%20a%20watch">Order on WhatsApp</a></header>
+<meta name="description" content="Krown Kraft premium watches. Luxury, Smart & Classic. Free Shipping, COD Available, Pan India Delivery.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#0a0a0a;color:#f3ead8}
+a{color:#c9a227}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 5%;border-bottom:1px solid #2a2415;position:sticky;top:0;background:rgba(10,10,10,.94);z-index:50;flex-wrap:wrap}
+.logo{color:#c9a227;letter-spacing:4px;font-size:20px}.logo small{display:block;font-size:10px;letter-spacing:3px;color:#cfc4a8}
+.socials a{color:#f3ead8;text-decoration:none;margin-left:16px;font-family:Arial;font-size:13px;letter-spacing:1px}
+.socials a:hover{color:#c9a227}
+.hero{text-align:center;padding:80px 20px 60px;background:radial-gradient(circle at 50% 0%,#33270a,#0a0a0a 65%)}
+.hero h1{font-size:54px;letter-spacing:8px;color:#c9a227;margin:0;font-weight:normal}
+.hero p{font-family:Arial;color:#d8cfb8;letter-spacing:2px;line-height:1.8}
+.btn{display:inline-block;background:#c9a227;color:#0a0a0a;padding:12px 24px;text-decoration:none;font-family:Arial;font-weight:bold;letter-spacing:1px;border:none;cursor:pointer;font-size:14px}
+.btn:hover{background:#e3bc3a}.btn.wa{background:#25D366;color:#fff}.btn.tg{background:#229ED9;color:#fff}
+.filters{text-align:center;padding:34px 12px 6px}
+.filters button{background:none;border:1px solid #c9a227;color:#f3ead8;padding:10px 22px;margin:4px;font-family:Arial;letter-spacing:1px;cursor:pointer}
+.filters button.active{background:#c9a227;color:#0a0a0a;font-weight:bold}
+h2{text-align:center;letter-spacing:5px;font-weight:normal;color:#c9a227;margin:36px 0 6px}
+.sub{text-align:center;color:#b8ab8a;font-family:Arial;margin:0 16px 26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px;padding:10px 5% 60px;max-width:1300px;margin:auto}
+.card{background:#141210;border:1px solid #2c2618;padding:18px;text-align:center;transition:.25s;cursor:pointer}
+.card:hover{border-color:#c9a227;transform:translateY(-4px)}
+.card .media{aspect-ratio:1;background:radial-gradient(circle,#2b2107,#111);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.card .media img{width:100%;height:100%;object-fit:cover}
+.card .media .soon{font-family:Arial;color:#c9a227;letter-spacing:2px;padding:20px;line-height:1.9}
+.cat{font-family:Arial;font-size:11px;letter-spacing:3px;color:#c9a227;margin-top:14px;text-transform:uppercase}
+.card h3{font-weight:normal;font-size:22px;margin:8px 0}
+.card p{font-family:Arial;color:#cfc4a8;font-size:14px;line-height:1.6;min-height:44px}
+.price{font-size:26px;color:#c9a227}.ship{font-family:Arial;color:#9c9074;font-size:12px;margin:4px 0 14px}
+.order{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}.order .btn{padding:11px 16px;font-size:13px}
+section.info{max-width:820px;margin:0 auto 50px;padding:0 20px;text-align:center}
+section.info p{font-family:Arial;color:#cfc4a8;line-height:1.9}
+footer{text-align:center;padding:40px 20px;border-top:1px solid #2c2618;color:#9c9074;font-family:Arial;line-height:2}
+footer a{color:#f3ead8;text-decoration:none;margin:0 10px}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:100;overflow:auto;padding:24px 14px}
+.modal.open{display:block}
+.modal-box{max-width:900px;margin:auto;background:#141210;border:1px solid #c9a227;padding:24px;text-align:center;position:relative}
+.close{position:absolute;top:8px;right:14px;background:none;border:none;color:#c9a227;font-size:30px;cursor:pointer}
+.main-media img,.main-media video{max-width:100%;max-height:62vh}
+.thumbs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+.thumbs img,.thumbs .vthumb{width:72px;height:72px;object-fit:cover;cursor:pointer;border:1px solid #444;background:#222;color:#c9a227;display:flex;align-items:center;justify-content:center;font-family:Arial;font-size:12px}
+.thumbs .sel{border-color:#c9a227}
+@media(max-width:600px){.hero h1{font-size:32px;letter-spacing:4px}.socials a{margin-left:8px;font-size:12px}}
+</style></head><body>
+<nav><div class="logo">KK &nbsp;KROWN KRAFT<small>PREMIUM WATCHES</small></div>
+<div class="socials">
+<a href="https://www.instagram.com/krownkraftindia/" target="_blank" rel="noopener">INSTAGRAM</a>
+<a href="https://www.facebook.com/krownkraftindia/" target="_blank" rel="noopener">FACEBOOK</a>
+<a href="https://t.me/krownkraftindia" target="_blank" rel="noopener">TELEGRAM</a>
+</div></nav>
+<header class="hero"><h1>KROWN KRAFT</h1>
+<p>LUXURY • SMART • CLASSIC WATCHES<br>Free Shipping &nbsp;|&nbsp; COD Available &nbsp;|&nbsp; Pan India Delivery</p>
+<a class="btn wa" href="https://wa.me/916386101580?text=Hi%20Krown%20Kraft,%20I%20want%20to%20order%20a%20watch">ORDER ON WHATSAPP</a>
+<a class="btn tg" href="https://t.me/krownkraftorderbot">ORDER ON TELEGRAM</a></header>
+
+<div class="filters" id="filters">
+<button data-f="all" class="active">All Watches</button>
+<button data-f="him">For Him</button>
+<button data-f="her">For Her</button>
+<button data-f="smart">Smart Watches</button>
+</div>
+<h2>THE COLLECTION</h2><p class="sub">Tap any watch to see all photos &amp; video</p>
 <div class="grid" id="grid"></div>
-<footer>© Krown Kraft • Order on WhatsApp: 6386101580<br>Instagram: @krownkraftindia • Facebook: facebook.com/krownkraftindia</footer>
+
+<section class="info"><h2>RETURN POLICY</h2>
+<p>Return is accepted only for <b>damaged, missing, or defective</b> products.<br>
+An <b>open-box video</b> is required as proof — please record a clear video while opening the parcel.<br>
+Without an open-box video, return/replacement cannot be processed.</p></section>
+
+<footer>© Krown Kraft — Premium Watches<br>
+Order on WhatsApp: 6386101580<br>
+<a href="https://www.instagram.com/krownkraftindia/">Instagram @krownkraftindia</a> •
+<a href="https://www.facebook.com/krownkraftindia/">Facebook</a> •
+<a href="https://t.me/krownkraftindia">Telegram Channel</a> •
+<a href="https://t.me/krownkraftorderbot">Order Bot</a>
+</footer>
+
+<div class="modal" id="modal"><div class="modal-box">
+<button class="close" onclick="closeModal()">&times;</button>
+<div id="modalContent"></div>
+</div></div>
+
 <script>
-const products=[
-["Luxury Rose Gold Watch (Women)",2049],["Premium Chronograph 42mm (Men)",2399],["Diver Style Luxury Watch (Men)",5599],
-["Classic Chronograph (Men)",2199],["Rose Gold Premium Watch (Women)",1949],["Elegant Ladies Watch",1698],
-["Square Dial Premium Watch",1998],["Chronograph 44mm (Men)",2198],["Premium Chronograph (Men)",2199],
-["Open Heart Automatic Style Watch",4398]];
-document.getElementById('grid').innerHTML=products.map(p=>`<div class="card"><h3>${p[0]}</h3><div class="price">₹${p[1].toLocaleString('en-IN')}</div><div>+ Shipping • COD Available</div><a class="btn" href="https://wa.me/916386101580?text=${encodeURIComponent('Hi Krown Kraft, I want to order: '+p[0]+' (₹'+p[1]+')')}">Order Now</a></div>`).join('');
+const PRODUCTS=[{"slug": "sofie-rose-gold", "name": "Sofie Rose Gold", "category": "her", "catalogue_price": 1650, "price": 2149, "shipping": "Free Shipping", "description": "Elegant rose-gold dial with a slim premium strap — daily luxury for her.", "hero": "products/sofie-rose-gold/hero.jpg", "images": ["products/sofie-rose-gold/img-01.jpg", "products/sofie-rose-gold/img-02.jpg", "products/sofie-rose-gold/img-03.jpg", "products/sofie-rose-gold/img-04.jpg", "products/sofie-rose-gold/img-05.jpg"], "videos": ["products/sofie-rose-gold/video-01.mp4"]}, {"slug": "sport-chronograph-42", "name": "Sport Chronograph 42mm", "category": "him", "catalogue_price": 2000, "price": 2499, "shipping": "Free Shipping", "description": "Bold 42mm chronograph with a sporty luxury design and premium metal finish.", "hero": "products/sport-chronograph-42/hero.jpg", "images": ["products/sport-chronograph-42/img-01.jpg", "products/sport-chronograph-42/img-02.jpg", "products/sport-chronograph-42/img-03.jpg"], "videos": ["products/sport-chronograph-42/video-01.mp4"]}, {"slug": "diver-300m", "name": "Diver 300M Luxury", "category": "him", "catalogue_price": 5200, "price": 5699, "shipping": "Free Shipping", "description": "Deep-sea diver style with rotating bezel and a heavy premium build.", "hero": "products/diver-300m/hero.jpg", "images": ["products/diver-300m/img-01.jpg", "products/diver-300m/img-02.jpg", "products/diver-300m/img-03.jpg", "products/diver-300m/img-04.jpg", "products/diver-300m/img-05.jpg"], "videos": ["products/diver-300m/video-01.mp4", "products/diver-300m/video-02.mp4"]}, {"slug": "museum-chronograph", "name": "Minimal Museum Chronograph", "category": "him", "catalogue_price": 1800, "price": 2299, "shipping": "Free Shipping", "description": "Clean minimal dial, classic design — perfect for formal wear.", "hero": "products/museum-chronograph/hero.jpg", "images": ["products/museum-chronograph/img-01.jpg", "products/museum-chronograph/img-02.jpg", "products/museum-chronograph/img-03.jpg", "products/museum-chronograph/img-04.jpg", "products/museum-chronograph/img-05.jpg", "products/museum-chronograph/img-06.jpg", "products/museum-chronograph/img-07.jpg"], "videos": []}, {"slug": "rose-gold-crystal", "name": "Rose Gold Crystal Watch", "category": "her", "catalogue_price": 1550, "price": 2049, "shipping": "Free Shipping", "description": "Rose gold finish with a crystal-studded dial, for parties and every day.", "hero": "products/rose-gold-crystal/hero.jpg", "images": ["products/rose-gold-crystal/img-01.jpg", "products/rose-gold-crystal/img-02.jpg", "products/rose-gold-crystal/img-03.jpg"], "videos": ["products/rose-gold-crystal/video-01.mp4"]}, {"slug": "elegance-for-her", "name": "Elegance For Her", "category": "her", "catalogue_price": 1299, "price": 1798, "shipping": "Free Shipping", "description": "Slim elegant design with a premium look at a budget price.", "hero": "products/elegance-for-her/hero.jpg", "images": ["products/elegance-for-her/img-01.jpg", "products/elegance-for-her/img-02.jpg", "products/elegance-for-her/img-03.jpg", "products/elegance-for-her/img-04.jpg", "products/elegance-for-her/img-05.jpg", "products/elegance-for-her/img-06.jpg", "products/elegance-for-her/img-07.jpg", "products/elegance-for-her/img-08.jpg", "products/elegance-for-her/img-09.jpg"], "videos": []}, {"slug": "square-dial-premium", "name": "Square Dial Premium", "category": "him", "catalogue_price": 1599, "price": 2098, "shipping": "Free Shipping", "description": "Modern square dial with a ceramic-style finish and unique premium look.", "hero": "products/square-dial-premium/hero.jpg", "images": ["products/square-dial-premium/img-01.jpg", "products/square-dial-premium/img-02.jpg", "products/square-dial-premium/img-03.jpg", "products/square-dial-premium/img-04.jpg", "products/square-dial-premium/img-05.jpg"], "videos": ["products/square-dial-premium/video-01.mp4"]}, {"slug": "chronograph-44", "name": "Chronograph 44mm", "category": "him", "catalogue_price": 1799, "price": 2298, "shipping": "Free Shipping", "description": "Big 44mm dial, bold chronograph, strong wrist presence.", "hero": "products/chronograph-44/hero.jpg", "images": ["products/chronograph-44/img-01.jpg", "products/chronograph-44/img-02.jpg", "products/chronograph-44/img-03.jpg", "products/chronograph-44/img-04.jpg", "products/chronograph-44/img-05.jpg", "products/chronograph-44/img-06.jpg", "products/chronograph-44/img-07.jpg", "products/chronograph-44/img-08.jpg"], "videos": ["products/chronograph-44/video-01.mp4"]}, {"slug": "premium-chronograph", "name": "Premium Chronograph", "category": "him", "catalogue_price": 1800, "price": 2299, "shipping": "Free Shipping", "description": "Premium chronograph design with a rich dial texture and luxury feel.", "hero": "products/premium-chronograph/hero.jpg", "images": ["products/premium-chronograph/img-01.jpg", "products/premium-chronograph/img-02.jpg", "products/premium-chronograph/img-03.jpg", "products/premium-chronograph/img-04.jpg", "products/premium-chronograph/img-05.jpg", "products/premium-chronograph/img-06.jpg", "products/premium-chronograph/img-07.jpg"], "videos": ["products/premium-chronograph/video-01.mp4"]}, {"slug": "open-heart-automatic", "name": "Open Heart Automatic", "category": "him", "catalogue_price": 3999, "price": 4498, "shipping": "Free Shipping", "description": "Open-heart dial with visible movement style — a true luxury experience.", "hero": "products/open-heart-automatic/hero.jpg", "images": ["products/open-heart-automatic/img-01.jpg", "products/open-heart-automatic/img-02.jpg", "products/open-heart-automatic/img-03.jpg", "products/open-heart-automatic/img-04.jpg", "products/open-heart-automatic/img-05.jpg", "products/open-heart-automatic/img-06.jpg"], "videos": ["products/open-heart-automatic/video-01.mp4", "products/open-heart-automatic/video-02.mp4"]}, {"slug": "classic-complication", "name": "Classic Complication Chronograph", "category": "him", "catalogue_price": 2099, "price": 2598, "shipping": "Free Shipping", "description": "Timeless classic chronograph with detailed sub-dials and heritage styling.", "hero": "products/classic-complication/hero.jpg", "images": ["products/classic-complication/img-01.jpg", "products/classic-complication/img-02.jpg", "products/classic-complication/img-03.jpg", "products/classic-complication/img-04.jpg", "products/classic-complication/img-05.jpg", "products/classic-complication/img-06.jpg", "products/classic-complication/img-07.jpg", "products/classic-complication/img-08.jpg", "products/classic-complication/img-09.jpg"], "videos": []}, {"slug": "heritage-classic", "name": "Heritage Classic", "category": "him", "catalogue_price": 1500, "price": 1999, "shipping": "Free Shipping", "description": "Refined heritage design with a clean dial and polished case.", "hero": "products/heritage-classic/hero.jpg", "images": ["products/heritage-classic/img-01.jpg", "products/heritage-classic/img-02.jpg", "products/heritage-classic/img-03.jpg"], "videos": ["products/heritage-classic/video-01.mp4"]}, {"slug": "racing-chronograph", "name": "Racing Chronograph", "category": "him", "catalogue_price": 2500, "price": 2999, "shipping": "Free Shipping", "description": "Motorsport-inspired racing chronograph with a bold sporty case.", "hero": "products/racing-chronograph/hero.jpg", "images": ["products/racing-chronograph/img-01.jpg", "products/racing-chronograph/img-02.jpg", "products/racing-chronograph/img-03.jpg", "products/racing-chronograph/img-04.jpg", "products/racing-chronograph/img-05.jpg", "products/racing-chronograph/img-06.jpg", "products/racing-chronograph/img-07.jpg"], "videos": ["products/racing-chronograph/video-01.mp4"]}, {"slug": "ceramic-chronograph", "name": "Ceramic Chronograph", "category": "him", "catalogue_price": 1899, "price": 2398, "shipping": "Free Shipping", "description": "Sleek ceramic-style chronograph with a modern premium finish.", "hero": "products/ceramic-chronograph/hero.jpg", "images": ["products/ceramic-chronograph/img-01.jpg", "products/ceramic-chronograph/img-02.jpg", "products/ceramic-chronograph/img-03.jpg", "products/ceramic-chronograph/img-04.jpg", "products/ceramic-chronograph/img-05.jpg", "products/ceramic-chronograph/img-06.jpg", "products/ceramic-chronograph/img-07.jpg"], "videos": ["products/ceramic-chronograph/video-01.mp4"]}, {"slug": "landmark-automatic-40", "name": "Landmark Automatic 40mm", "category": "him", "catalogue_price": 1800, "price": 2299, "shipping": "Free Shipping", "description": "40mm automatic-style classic with a fluted bezel and elegant dial.", "hero": "products/landmark-automatic-40/hero.jpg", "images": ["products/landmark-automatic-40/img-01.jpg", "products/landmark-automatic-40/img-02.jpg", "products/landmark-automatic-40/img-03.jpg", "products/landmark-automatic-40/img-04.jpg", "products/landmark-automatic-40/img-05.jpg"], "videos": []}, {"slug": "bold-oversized-chronograph", "name": "Bold Oversized Chronograph", "category": "him", "catalogue_price": 1999, "price": 2498, "shipping": "Free Shipping", "description": "Oversized bold chronograph built to stand out on the wrist.", "hero": "products/bold-oversized-chronograph/hero.jpg", "images": ["products/bold-oversized-chronograph/img-01.jpg", "products/bold-oversized-chronograph/img-02.jpg", "products/bold-oversized-chronograph/img-03.jpg", "products/bold-oversized-chronograph/img-04.jpg", "products/bold-oversized-chronograph/img-05.jpg"], "videos": ["products/bold-oversized-chronograph/video-01.mp4"]}, {"slug": "elegant-dress-watch", "name": "Elegant Dress Watch", "category": "him", "catalogue_price": 1599, "price": 2098, "shipping": "Free Shipping", "description": "Slim elegant dress watch with a luxury finish for formal occasions.", "hero": "products/elegant-dress-watch/hero.jpg", "images": ["products/elegant-dress-watch/img-01.jpg", "products/elegant-dress-watch/img-02.jpg", "products/elegant-dress-watch/img-03.jpg", "products/elegant-dress-watch/img-04.jpg", "products/elegant-dress-watch/img-05.jpg", "products/elegant-dress-watch/img-06.jpg", "products/elegant-dress-watch/img-07.jpg", "products/elegant-dress-watch/img-08.jpg", "products/elegant-dress-watch/img-09.jpg", "products/elegant-dress-watch/img-10.jpg", "products/elegant-dress-watch/img-11.jpg"], "videos": []}, {"slug": "vintage-heritage-classic", "name": "Vintage Heritage Classic", "category": "him", "catalogue_price": 1650, "price": 2149, "shipping": "Free Shipping", "description": "Vintage-inspired heritage classic with timeless styling.", "hero": "products/vintage-heritage-classic/hero.jpg", "images": ["products/vintage-heritage-classic/img-01.jpg", "products/vintage-heritage-classic/img-02.jpg", "products/vintage-heritage-classic/img-03.jpg", "products/vintage-heritage-classic/img-04.jpg", "products/vintage-heritage-classic/img-05.jpg", "products/vintage-heritage-classic/img-06.jpg", "products/vintage-heritage-classic/img-07.jpg", "products/vintage-heritage-classic/img-08.jpg"], "videos": ["products/vintage-heritage-classic/video-01.mp4"]}, {"slug": "pro-diver", "name": "Pro Diver Watch", "category": "him", "catalogue_price": 1899, "price": 2398, "shipping": "Free Shipping", "description": "Professional diver style with a unidirectional bezel and bold markers.", "hero": "products/pro-diver/hero.jpg", "images": ["products/pro-diver/img-01.jpg", "products/pro-diver/img-02.jpg", "products/pro-diver/img-03.jpg", "products/pro-diver/img-04.jpg", "products/pro-diver/img-05.jpg", "products/pro-diver/img-06.jpg"], "videos": []}, {"slug": "oval-elegance", "name": "Oval Elegance Watch", "category": "her", "catalogue_price": 1699, "price": 2198, "shipping": "Free Shipping", "description": "Graceful oval case with an elegant luxury dial for her.", "hero": "products/oval-elegance/hero.jpg", "images": ["products/oval-elegance/img-01.jpg", "products/oval-elegance/img-02.jpg", "products/oval-elegance/img-03.jpg", "products/oval-elegance/img-04.jpg"], "videos": ["products/oval-elegance/video-01.mp4"]}, {"slug": "precision-day-date-41", "name": "Precision Day-Date 41mm", "category": "him", "catalogue_price": 1650, "price": 2149, "shipping": "Free Shipping", "description": "41mm precision classic with day and date display.", "hero": "products/precision-day-date-41/hero.jpg", "images": ["products/precision-day-date-41/img-01.jpg", "products/precision-day-date-41/img-02.jpg", "products/precision-day-date-41/img-03.jpg", "products/precision-day-date-41/img-04.jpg", "products/precision-day-date-41/img-05.jpg", "products/precision-day-date-41/img-06.jpg", "products/precision-day-date-41/img-07.jpg"], "videos": ["products/precision-day-date-41/video-01.mp4"]}, {"slug": "tailor-classic-35", "name": "Tailor Classic 35mm", "category": "her", "catalogue_price": 1999, "price": 2498, "shipping": "Free Shipping", "description": "35mm tailored classic with a clean, versatile premium look.", "hero": "products/tailor-classic-35/hero.jpg", "images": ["products/tailor-classic-35/img-01.jpg", "products/tailor-classic-35/img-02.jpg", "products/tailor-classic-35/img-03.jpg", "products/tailor-classic-35/img-04.jpg", "products/tailor-classic-35/img-05.jpg", "products/tailor-classic-35/img-06.jpg", "products/tailor-classic-35/img-07.jpg", "products/tailor-classic-35/img-08.jpg", "products/tailor-classic-35/img-09.jpg"], "videos": ["products/tailor-classic-35/video-01.mp4"]}, {"slug": "fit-band-air", "name": "Fit Band Air", "category": "smart", "catalogue_price": 1899, "price": 2398, "shipping": "Free Shipping", "description": "Lightweight fitness band with health tracking.", "hero": null, "images": [], "videos": [], "coming_soon": true, "note": "Actual catalogue images coming soon"}, {"slug": "amoled-smartwatch-pro", "name": "AMOLED Smartwatch Pro", "category": "smart", "catalogue_price": 1750, "price": 2249, "shipping": "Free Shipping", "description": "Bright AMOLED display smartwatch with calling features.", "hero": null, "images": [], "videos": [], "coming_soon": true, "note": "Actual catalogue images coming soon"}, {"slug": "fitness-band-pro", "name": "Fitness Band Pro", "category": "smart", "catalogue_price": 1799, "price": 2298, "shipping": "Free Shipping", "description": "Advanced fitness and recovery tracking band.", "hero": null, "images": [], "videos": [], "coming_soon": true, "note": "Actual catalogue images coming soon"}, {"slug": "smartwatch-8", "name": "Smartwatch 8", "category": "smart", "catalogue_price": 2600, "price": 3099, "shipping": "Free Shipping", "description": "Premium smartwatch with health and fitness tracking.", "hero": null, "images": [], "videos": [], "coming_soon": true, "note": "Actual catalogue images coming soon"}, {"slug": "smartwatch-8-silver", "name": "Smartwatch 8 Silver", "category": "smart", "catalogue_price": 2600, "price": 3099, "shipping": "Free Shipping", "description": "Premium smartwatch in a silver finish.", "hero": null, "images": [], "videos": [], "coming_soon": true, "note": "Actual catalogue images coming soon"}, {"slug": "ultra-smartwatch", "name": "Ultra Smartwatch", "category": "smart", "catalogue_price": 2399, "price": 2898, "shipping": "Free Shipping", "description": "Rugged ultra smartwatch with a big bright display.", "hero": null, "images": [], "videos": [], "coming_soon": true, "note": "Actual catalogue images coming soon"}];
+const CAT={him:"For Him",her:"For Her",smart:"Smart Watches"};
+const inr=n=>"₹"+n.toLocaleString("en-IN");
+function orderBtns(p){
+  const msg=encodeURIComponent("Hi Krown Kraft, I want to order: "+p.name+" ("+inr(p.price)+", Free Shipping)");
+  return `<div class="order">
+   <a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/916386101580?text=${msg}">Order on WhatsApp</a>
+   <a class="btn tg" target="_blank" rel="noopener" href="https://t.me/krownkraftorderbot">Order on Telegram</a></div>`;
+}
+function render(f){
+  document.getElementById("grid").innerHTML=PRODUCTS
+   .filter(p=>f==="all"||p.category===f)
+   .map(p=>`<article class="card" onclick="openModal('${p.slug}')">
+     <div class="media">${p.hero?`<img loading="lazy" src="${p.hero}" alt="${p.name}">`
+        :`<div class="soon">⌚<br>SMART WATCH<br><small>Actual images coming soon</small></div>`}</div>
+     <div class="cat">${CAT[p.category]}</div><h3>${p.name}</h3><p>${p.description}</p>
+     <div class="price">${inr(p.price)}</div><div class="ship">Free Shipping • COD Available</div>
+     ${orderBtns(p)}</article>`).join("");
+}
+document.getElementById("filters").addEventListener("click",e=>{
+  if(e.target.tagName!=="BUTTON")return;
+  document.querySelectorAll("#filters button").forEach(b=>b.classList.remove("active"));
+  e.target.classList.add("active");render(e.target.dataset.f);
+});
+let cur=null;
+function showMedia(type,src,el){
+  document.querySelectorAll(".thumbs>*").forEach(t=>t.classList.remove("sel"));
+  if(el)el.classList.add("sel");
+  document.getElementById("mainMedia").innerHTML=type==="video"
+    ?`<video src="${src}" controls autoplay muted loop playsinline></video>`
+    :`<img src="${src}" alt="${cur.name}">`;
+}
+function openModal(slug){
+  cur=PRODUCTS.find(p=>p.slug===slug);if(!cur)return;
+  const thumbs=[...cur.images.map(s=>`<img src="${s}" onclick="showMedia('img','${s}',this)">`),
+    ...cur.videos.map(s=>`<div class="vthumb" onclick="showMedia('video','${s}',this)">▶ VIDEO</div>`)].join("");
+  document.getElementById("modalContent").innerHTML=`
+    <div class="cat">${CAT[cur.category]}</div><h3 style="font-size:28px;font-weight:normal;margin:8px 0">${cur.name}</h3>
+    <div class="main-media" id="mainMedia">${cur.images.length?`<img src="${cur.images[0]}" alt="${cur.name}">`
+      :`<div class="soon" style="font-family:Arial;color:#c9a227;padding:60px 10px">⌚ Actual catalogue images coming soon</div>`}</div>
+    <div class="thumbs">${thumbs}</div>
+    <p style="font-family:Arial;color:#cfc4a8;line-height:1.7">${cur.description}</p>
+    <div class="price">${inr(cur.price)}</div><div class="ship">Free Shipping • COD Available • Pan India Delivery</div>
+    ${orderBtns(cur)}`;
+  document.getElementById("modal").classList.add("open");
+  document.body.style.overflow="hidden";
+}
+function closeModal(){document.getElementById("modal").classList.remove("open");document.body.style.overflow="";
+  document.getElementById("modalContent").innerHTML="";}
+document.getElementById("modal").addEventListener("click",e=>{if(e.target.id==="modal")closeModal();});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal();});
+render("all");
 </script></body></html>
