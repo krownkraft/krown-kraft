@@ -501,9 +501,8 @@ function openModal(p){
   var main = document.getElementById("modalMain");
   var thumbs = document.getElementById("modalThumbs");
   function show(src, isVideo, el){
-    main.innerHTML = isVideo ? '<video src="' + src + '" poster="' + p.img + '" controls autoplay muted playsinline></video>'
+    main.innerHTML = isVideo ? '<video src="' + src + '" poster="' + p.img + '" controls autoplay playsinline></video>'
                              : '<img id="modalImg" src="' + src + '" alt="' + p.name + ' watch">';
-    var vid = main.querySelector('video'); if(vid){ vid.muted = true; vid.setAttribute('muted',''); }
     thumbs.querySelectorAll(".sel").forEach(function(t){ t.classList.remove("sel"); });
     if(el) el.classList.add("sel");
   }
