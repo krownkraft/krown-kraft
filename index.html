@@ -287,8 +287,8 @@ footer{padding:4rem clamp(1.4rem,6vw,5rem) 2rem}
         <li><span>Delivery</span><span>Free Shipping · Pan India · COD available</span></li>
         <li><span>Price</span><span>₹4,498 · Free Shipping</span></li>
       </ul>
-      <a class="btn btn-gold" href="https://wa.me/916386101580?text=Hello%20Krown%20Kraft%2C%20I%20want%20to%20order%20the%20Open%20Heart%20Automatic%20(%E2%82%B94%2C498%2C%20Free%20Shipping).%20Please%20share%20details." target="_blank" rel="noopener">Order on WhatsApp</a>
-      <a class="btn btn-ghost" href="https://t.me/krownkraftorderbot" target="_blank" rel="noopener" style="margin-left:.6rem">Order on Telegram</a>
+      <a class="btn btn-gold" href="https://wa.me/916386101580?text=Hello%20Krown%20Kraft%2C%20I%20want%20to%20order%20the%20Open%20Heart%20Automatic%20(%E2%82%B94%2C498%20/%20approx%2048.46%20USDT%2C%20rate%20may%20vary).%20Free%20Shipping%2C%20COD%20available.%20Product%20image%3A%20https%3A//krownkraft.github.io/krown-kraft/product-images/p_9.jpg%20Website%3A%20https%3A//krownkraft.github.io/krown-kraft/%20Please%20share%20details." target="_blank" rel="noopener">Order on WhatsApp</a>
+      <a class="btn btn-ghost" href="https://t.me/krownkraftorderbot?start=p_9" target="_blank" rel="noopener" style="margin-left:.6rem">Order on Telegram</a>
     </div>
   </div>
 </section>
@@ -450,7 +450,7 @@ footer{padding:4rem clamp(1.4rem,6vw,5rem) 2rem}
         <span class="ship">Free Shipping · COD Available</span>
       </div>
       <a class="order-btn" id="modalOrder" href="#" target="_blank" rel="noopener">Order on WhatsApp</a>
-      <a class="order-btn tg-btn" href="https://t.me/krownkraftorderbot" target="_blank" rel="noopener">Order on Telegram</a>
+      <a class="order-btn tg-btn" id="modalTelegram" href="https://t.me/krownkraftorderbot" target="_blank" rel="noopener">Order on Telegram</a>
       <p style="margin-top:1.1rem;font-size:.85rem">Free shipping, Pan India delivery. Pay cash when your watch arrives. Please record an open-box video on delivery — it is required as proof for any return.</p>
     </div>
   </div>
@@ -462,7 +462,7 @@ var products = [{"name": "Rose Gold Slim Watch", "cat": "women", "catLabel": "Fo
 
 function fmt(n){ return "₹" + n.toLocaleString("en-IN"); }
 function orderLink(p){
-  return WA + encodeURIComponent("Hello Krown Kraft, I want to order the " + p.name + " (" + fmt(p.price) + ", Free Shipping). Please share details.");
+  return WA + encodeURIComponent("Hello Krown Kraft, I want to order the " + p.name + " (" + fmt(p.price) + " / approx " + (p.price/92.82).toFixed(2) + " USDT, rate may vary). Free Shipping, COD available. Product image: https://krownkraft.github.io/krown-kraft/product-images/p_" + products.indexOf(p) + ".jpg Website: https://krownkraft.github.io/krown-kraft/ Please share details.");
 }
 
 var waSvg = '<svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4 29l7.6-2c1.3.7 2.9 1.1 4.4 1.1 6.6 0 12-5.3 12-11.9C28 8.3 22.6 3 16 3zm5.6 15.9c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.6l.4-.4c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.8 4.4 3.9 1.7.7 2.1.8 2.9.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg>';
@@ -482,7 +482,7 @@ products.forEach(function(p, i){
       '<p class="card-desc">' + p.desc + '</p>' +
       '<div class="price-row"><span class="price">' + fmt(p.price) + '</span><span class="ship">Free Shipping</span></div>' +
       '<a class="order-btn" href="' + orderLink(p) + '" target="_blank" rel="noopener">' + waSvg + 'Order on WhatsApp</a>' +
-      '<a class="order-btn tg-btn" href="https://t.me/krownkraftorderbot" target="_blank" rel="noopener">' + tgSvg + 'Order on Telegram</a>' +
+      '<a class="order-btn tg-btn" href="https://t.me/krownkraftorderbot?start=p_' + i + '" target="_blank" rel="noopener">' + tgSvg + 'Order on Telegram</a>' +
     '</div>';
   grid.appendChild(card);
 });
@@ -530,6 +530,7 @@ function openModal(p){
   document.getElementById("modalDesc").textContent = p.desc;
   document.getElementById("modalPrice").textContent = fmt(p.price);
   document.getElementById("modalOrder").href = orderLink(p);
+  document.getElementById("modalTelegram").href = "https://t.me/krownkraftorderbot?start=p_" + products.indexOf(p);
   modal.classList.add("open");
   document.body.style.overflow = "hidden";
 }
